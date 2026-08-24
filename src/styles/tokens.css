@@ -1,0 +1,157 @@
+@import "@radix-ui/colors/red-dark.css";
+
+:root,
+:root[data-theme="ember"] {
+  --app-bg: #16100e;
+  --surface: #211714;
+  --surface-raised: #2a1d18;
+  --surface-hover: #34231c;
+  --surface-active: #422b21;
+  --surface-selected: #38221b;
+  --footer-bg: #1b1311;
+  --toast-bg: #251916;
+  --key-bg: #2d1e19;
+  --border-subtle: #452d24;
+  --border-strong: #684234;
+  --text-primary: #fff3e8;
+  --text-secondary: #ddc4b5;
+  --text-tertiary: #a07e6e;
+  --accent: #ff5d3a;
+  --accent-secondary: #f6bd60;
+  --accent-tertiary: #9a6aff;
+  --accent-foreground: #1b0b07;
+  --focus-ring: #ff795b;
+  --success: #59d185;
+  --warning: #f6bd60;
+  --danger: #ff625f;
+  --glass-highlight: rgb(255 190 133 / 15%);
+  --accent-glow: rgb(255 93 58 / 24%);
+  --window-backdrop: blur(24px) saturate(125%);
+  --app-texture: repeating-linear-gradient(118deg, transparent 0 22px, rgb(255 255 255 / 1.2%) 23px 24px), linear-gradient(145deg, rgb(246 189 96 / 8%), transparent 34%, rgb(154 106 255 / 4%) 78%), linear-gradient(var(--app-bg), var(--app-bg));
+  --window-shadow: 0 22px 70px rgb(8 2 0 / 58%), 0 0 32px var(--accent-glow);
+  --toast-shadow: 0 12px 30px rgb(8 2 0 / 46%);
+}
+
+:root[data-theme="cyberpunk"] {
+  --app-bg: #060417;
+  --surface: #100b27;
+  --surface-raised: #171033;
+  --surface-hover: #201643;
+  --surface-active: #292054;
+  --surface-selected: #151e3d;
+  --footer-bg: #0b071d;
+  --toast-bg: #130d2c;
+  --key-bg: #1c1438;
+  --border-subtle: #38275c;
+  --border-strong: #695198;
+  --text-primary: #f0edff;
+  --text-secondary: #c6bee5;
+  --text-tertiary: #877baa;
+  --accent: #00fff7;
+  --accent-secondary: #ff2e97;
+  --accent-tertiary: #fcee0a;
+  --accent-foreground: #020d12;
+  --focus-ring: #00fff7;
+  --success: #00ff9c;
+  --warning: #fcee0a;
+  --danger: #ff4975;
+  --glass-highlight: rgb(0 255 247 / 25%);
+  --accent-glow: rgb(0 255 247 / 28%);
+  --window-backdrop: blur(18px) saturate(145%);
+  --app-texture: repeating-linear-gradient(0deg, transparent 0 3px, rgb(0 255 247 / 2.4%) 4px), linear-gradient(128deg, rgb(255 46 151 / 10%), transparent 28%, transparent 70%, rgb(0 255 247 / 8%)), linear-gradient(var(--app-bg), var(--app-bg));
+  --window-shadow: 0 22px 72px rgb(0 0 0 / 62%), 0 0 28px var(--accent-glow), -8px 0 25px rgb(255 46 151 / 10%);
+  --toast-shadow: 0 12px 34px rgb(0 0 0 / 50%), 0 0 18px var(--accent-glow);
+}
+
+:root[data-theme="crystal"] {
+  --app-bg: #dceff2;
+  --surface: rgb(255 255 255 / 56%);
+  --surface-raised: rgb(255 255 255 / 48%);
+  --surface-hover: rgb(255 255 255 / 68%);
+  --surface-active: rgb(226 247 249 / 78%);
+  --surface-selected: rgb(203 239 244 / 66%);
+  --footer-bg: rgb(246 253 254 / 55%);
+  --toast-bg: rgb(250 255 255 / 78%);
+  --key-bg: rgb(255 255 255 / 62%);
+  --border-subtle: rgb(70 126 136 / 18%);
+  --border-strong: rgb(64 119 131 / 32%);
+  --text-primary: #19333a;
+  --text-secondary: #41646b;
+  --text-tertiary: #6f8d93;
+  --accent: #168fa2;
+  --accent-secondary: #d54d91;
+  --accent-tertiary: #7359c4;
+  --accent-foreground: #f5ffff;
+  --focus-ring: #1aaabd;
+  --success: #18845f;
+  --warning: #a66516;
+  --danger: #c43c55;
+  --glass-highlight: rgb(255 255 255 / 82%);
+  --accent-glow: rgb(35 166 184 / 20%);
+  --window-backdrop: blur(34px) saturate(155%);
+  --app-texture: repeating-linear-gradient(125deg, transparent 0 45px, rgb(255 255 255 / 18%) 46px, transparent 48px), linear-gradient(140deg, rgb(35 166 184 / 12%), transparent 30%, rgb(213 77 145 / 9%) 64%, rgb(115 89 196 / 8%)), linear-gradient(rgb(235 248 250 / 91%), rgb(213 237 241 / 88%));
+  --window-shadow: 0 24px 65px rgb(30 74 84 / 26%), inset 0 0 28px rgb(255 255 255 / 28%);
+  --toast-shadow: 0 14px 34px rgb(30 74 84 / 22%);
+}
+
+:root[data-theme="catppuccin"] {
+  --app-bg: #1e1e2e;
+  --surface: #181825;
+  --surface-raised: #313244;
+  --surface-hover: #36384d;
+  --surface-active: #45475a;
+  --surface-selected: #29334a;
+  --footer-bg: #181825;
+  --toast-bg: #242435;
+  --key-bg: #313244;
+  --border-subtle: #45475a;
+  --border-strong: #585b70;
+  --text-primary: #cdd6f4;
+  --text-secondary: #bac2de;
+  --text-tertiary: #7f849c;
+  --accent: #89b4fa;
+  --accent-secondary: #f5c2e7;
+  --accent-tertiary: #fab387;
+  --accent-foreground: #11111b;
+  --focus-ring: #89dceb;
+  --success: #a6e3a1;
+  --warning: #f9e2af;
+  --danger: #f38ba8;
+  --glass-highlight: rgb(205 214 244 / 12%);
+  --accent-glow: rgb(137 180 250 / 18%);
+  --window-backdrop: blur(24px) saturate(125%);
+  --app-texture: linear-gradient(135deg, rgb(245 194 231 / 5%), transparent 32%, rgb(137 180 250 / 6%) 70%, rgb(250 179 135 / 4%)), linear-gradient(var(--app-bg), var(--app-bg));
+  --window-shadow: 0 22px 70px rgb(10 10 18 / 58%), 0 0 28px var(--accent-glow);
+  --toast-shadow: 0 12px 30px rgb(10 10 18 / 48%);
+}
+
+:root[data-theme="kanagawa"] {
+  --app-bg: #1f1f28;
+  --surface: #16161d;
+  --surface-raised: #2a2a37;
+  --surface-hover: #333340;
+  --surface-active: #3c3c4a;
+  --surface-selected: #2a3040;
+  --footer-bg: #181820;
+  --toast-bg: #252530;
+  --key-bg: #2a2a37;
+  --border-subtle: #363646;
+  --border-strong: #54546d;
+  --text-primary: #dcd7ba;
+  --text-secondary: #c8c093;
+  --text-tertiary: #727169;
+  --accent: #7e9cd8;
+  --accent-secondary: #d27e99;
+  --accent-tertiary: #dca561;
+  --accent-foreground: #16161d;
+  --focus-ring: #7fb4ca;
+  --success: #98bb6c;
+  --warning: #dca561;
+  --danger: #e46876;
+  --glass-highlight: rgb(220 215 186 / 10%);
+  --accent-glow: rgb(126 156 216 / 17%);
+  --window-backdrop: blur(22px) saturate(115%);
+  --app-texture: repeating-linear-gradient(8deg, transparent 0 27px, rgb(220 215 186 / 1.6%) 28px 29px), repeating-linear-gradient(98deg, transparent 0 46px, rgb(210 126 153 / 1.5%) 47px 48px), linear-gradient(145deg, rgb(220 165 97 / 5%), transparent 42%, rgb(126 156 216 / 5%)), linear-gradient(var(--app-bg), var(--app-bg));
+  --window-shadow: 0 22px 70px rgb(8 8 12 / 58%), 0 0 25px var(--accent-glow);
+  --toast-shadow: 0 12px 30px rgb(8 8 12 / 46%);
+}
